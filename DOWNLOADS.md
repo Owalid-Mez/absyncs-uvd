@@ -4,7 +4,7 @@
 
 | File | Description | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd-installer/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + WinFsp) | `41.66 MB` | `F63578300200AC0EA61522F65C44334C8723C65C95FA356964F343275A2F611E` |
+| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + WinFsp) | `41.66 MB` | `F63578300200AC0EA61522F65C44334C8723C65C95FA356964F343275A2F611E` |
 
 ### Verify Installer Integrity (PowerShell)
 
@@ -28,4 +28,4 @@ F63578300200AC0EA61522F65C44334C8723C65C95FA356964F343275A2F611E
 | `absyncs-uvd_1.0.5_amd64.deb` | Debian / Ubuntu package with `systemd` service |
 | `absyncs-uvd-1.0.5-linux-amd64.tar.gz` | Portable Linux archive with `install.sh` |
 
-Check the [GitHub Releases](https://github.com/Owalid-Mez/absyncs-uvd-installer/releases) page and [Linux User Guide](docs/ABSyncs-UVD-Linux-Guide.md) for Linux package downloads and setup.
+Check the [GitHub Releases](https://github.com/Owalid-Mez/absyncs-uvd/releases) page and [Linux User Guide](docs/ABSyncs-UVD-Linux-Guide.md) for Linux package downloads and setup.
