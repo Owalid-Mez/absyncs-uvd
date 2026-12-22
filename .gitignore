@@ -1,0 +1,20 @@
+# Safety guard: never commit secrets, keys, configs, databases, or source code
+*.pem
+*.key
+*.absreq
+*.abslic
+*.db
+*.db-shm
+*.db-wal
+*.pdb
+*.json
+*.exe
+uvs.json
+absyncs.uvd.json
+vendor-license-admin/
+src/
+tests/
+staging/
+.vs/
+bin/
+obj/
