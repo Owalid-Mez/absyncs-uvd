@@ -4,7 +4,7 @@
 
 | File | Description | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + WinFsp) | `41.66 MB` | `F63578300200AC0EA61522F65C44334C8723C65C95FA356964F343275A2F611E` |
+| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + Kernel Driver) | `41.66 MB` | `F63578300200AC0EA61522F65C44334C8723C65C95FA356964F343275A2F611E` |
 
 ### Verify Installer Integrity (PowerShell)
 

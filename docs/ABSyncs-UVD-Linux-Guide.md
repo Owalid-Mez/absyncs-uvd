@@ -1,29 +1,16 @@
 # ABSyncs UVD Linux Guide (v1.0.5)
 
-This guide covers installing, licensing, configuring, and running **ABSyncs UVD** on Linux (Debian, Ubuntu, and other distributions with FUSE3).
+This guide covers installing, licensing, configuring, and running **ABSyncs UVD** on Linux (Debian, Ubuntu, and other 64-bit Linux distributions).
 
 ---
 
-## 1. Prerequisites
+## 1. System Requirements
 
-ABSyncs UVD mounts virtual drives on Linux using **FUSE3** (`libfuse3`).
-
-On Debian / Ubuntu:
-
-```bash
-sudo apt update
-sudo apt install -y fuse3 libfuse3-4
-```
-
-*(On older Debian/Ubuntu releases where `libfuse3-4` is unavailable, install `libfuse3-3`.)*
-
-Verify `/dev/fuse` exists:
-
-```bash
-ls -l /dev/fuse
-```
-
-If you plan to mount FUSE drives as a non-root user with `allow_other`, ensure `user_allow_other` is enabled in `/etc/fuse.conf`.
+- **OS:** Debian 11+, Ubuntu 20.04+, or compatible 64-bit Linux
+- **CPU:** 64-bit Dual-Core 1.6 GHz+ (4+ cores recommended for Turbo Copy)
+- **RAM:** 2 GB minimum (4 GB+ recommended)
+- **Disk:** 150 MB free + local catalog/cache space
+- **Driver:** Bundled/auto-installed via the `.deb` package or `install.sh`
 
 ---
 
@@ -32,8 +19,7 @@ If you plan to mount FUSE drives as a non-root user with `allow_other`, ensure `
 ### Option A: Debian / Ubuntu (`.deb` package)
 
 ```bash
-sudo dpkg -i absyncs-uvd_1.0.5_amd64.deb
-sudo apt-get install -f -y
+sudo apt install ./absyncs-uvd_1.0.5_amd64.deb
 ```
 
 The `.deb` package installs:
@@ -128,7 +114,7 @@ absyncs-uvd license-activate "ABS1...."
    sudo absyncs-uvd doctor --config /etc/absyncs-uvd/absyncs.uvd.json
    ```
 
-   This checks `/dev/fuse`, FUSE3 availability, machine ID, license tier, and probes every configured destination.
+   This checks the virtual drive driver, machine ID, license tier, and probes every configured destination.
 
 ---
 

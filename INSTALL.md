@@ -4,8 +4,7 @@
 
 1. Download **`ABSyncs-UVD-Setup-1.0.5.exe`** from [DOWNLOADS.md](DOWNLOADS.md) and verify its SHA-256 checksum.
 2. Run the installer as **Administrator**.
-   - Installs **ABSyncs UVD** (`absyncsuvd_ui.exe`) and the Windows CLI (`abs_cli.exe`).
-   - Automatically installs the **WinFsp** virtual drive kernel driver if missing.
+   - Installs **ABSyncs UVD** (`absyncsuvd_ui.exe`), the Windows CLI (`abs_cli.exe`), and the **ABSyncs Virtual Drive Kernel Driver**.
 3. Launch **ABSyncs UVD** from the Desktop or Start Menu.
 4. Click **`+ Add Destination`** to connect your first storage target (Local, SMB, NFS, FTP, SFTP, WebDAV, S3, or Dropbox).
 
@@ -13,21 +12,15 @@
 
 ---
 
-## Linux (Debian / Ubuntu / FUSE3)
+## Linux (x64)
 
-### 1. Install FUSE3
+### 1. Install ABSyncs UVD
 
+The ABSyncs Linux Virtual Filesystem Driver dependency is handled automatically by the `.deb` package and `install.sh`.
+
+**Via `.deb` package (Debian / Ubuntu):**
 ```bash
-sudo apt update
-sudo apt install -y fuse3 libfuse3-4
-```
-
-### 2. Install ABSyncs UVD
-
-**Via `.deb` package:**
-```bash
-sudo dpkg -i absyncs-uvd_1.0.5_amd64.deb
-sudo apt-get install -f -y
+sudo apt install ./absyncs-uvd_1.0.5_amd64.deb
 ```
 
 **Or via `.tar.gz`:**
@@ -37,7 +30,7 @@ cd absyncs-uvd-1.0.5-linux-amd64
 sudo ./install.sh
 ```
 
-### 3. Initialize, Diagnose & Start
+### 2. Initialize, Diagnose & Start
 
 ```bash
 sudo absyncs-uvd init --config /etc/absyncs-uvd/absyncs.uvd.json

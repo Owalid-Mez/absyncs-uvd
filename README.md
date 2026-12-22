@@ -31,7 +31,7 @@
 
 ## Overview
 
-**ABSyncs UVD** delivers a multi-virtual-disk engine for **Windows** and **Linux**. Mount multiple isolated virtual drives simultaneously (for example `U:` / `/mnt/absyncs-work` in **Mirror Sync** mode alongside `V:` / `/mnt/absyncs-media` in **Combined Pool** mode) backed by:
+**ABSyncs UVD** delivers a multi-virtual-disk engine for **Windows** and **Linux** (including the embedded **ABSyncs Virtual Drive Kernel Driver**). Mount multiple isolated virtual drives simultaneously (for example `U:` / `/mnt/absyncs-work` in **Mirror Sync** mode alongside `V:` / `/mnt/absyncs-media` in **Combined Pool** mode) backed by:
 
 - **Local Folders** (SSD / HDD / USB)
 - **SMB / Windows Shares**
@@ -51,7 +51,7 @@
 | [**Installation Instructions**](INSTALL.md) | Windows Setup, Linux `.deb` / `.tar.gz`, `systemd`, and Web Dashboard |
 | [**Release Notes (v1.0.5)**](RELEASE_NOTES.md) | What's new in v1.0.5 |
 | [**Windows User Guide**](docs/ABSyncs-User-Guide.md) | Complete Windows Tray & Dashboard manual |
-| [**Linux User Guide**](docs/ABSyncs-UVD-Linux-Guide.md) | Linux FUSE3 setup, licensing, `systemd`, and Web Dashboard |
+| [**Linux User Guide**](docs/ABSyncs-UVD-Linux-Guide.md) | Linux virtual drive setup, licensing, `systemd`, and Web Dashboard |
 | [**CLI Guide**](docs/ABSyncs-UVD-CLI-Guide.md) | Cross-platform `absyncs-uvd` / `abs_cli.exe` command reference |
 | [**Destination Setup Guide**](docs/ABSyncs-UVD-Destination-Setup-Guide.md) | Field-by-field setup for Local, SMB, NFS, FTP, SFTP, WebDAV, S3 & Dropbox |
 | [**End-User License Agreement**](EULA.md) | License terms, trial rules, and legal notices |
@@ -67,6 +67,19 @@
 - **Turbo Copy & Parallel Chunks:** Buffered asynchronous write-behind transfers, multi-stream chunked LAN sync, real-time `%` progress bar, and circular usage analytics.
 - **Linux Web Dashboard (`absyncs-uvd web`):** Built-in browser UI (`http://127.0.0.1:8765`) for managing disks, destinations, sync status, and offline `.absreq`/`.abslic` licensing on desktop or headless Linux servers.
 - **Credential Security:** Secrets encrypted locally using **Windows DPAPI (`CurrentUser`)** or **AES-256-GCM** on Linux.
+
+---
+
+## System Requirements
+
+| Component | Minimum | Recommended |
+| --- | --- | --- |
+| **OS (Windows)** | Windows 10 (64-bit) | Windows 10 / 11 (64-bit) |
+| **OS (Linux)** | Debian / Ubuntu / x64 Linux (64-bit) | Debian 12+ / Ubuntu 22.04+ (64-bit) |
+| **CPU** | 64-bit Dual-Core 1.6 GHz | 4+ Cores (for Turbo Copy & Parallel Chunks) |
+| **RAM** | 2 GB | 4 GB+ (for large multi-disk sync queues) |
+| **Disk Space** | 150 MB free + local catalog/cache | 1 GB+ free SSD space |
+| **Network** | LAN / Internet for remote & cloud backends | Gigabit LAN / broadband |
 
 ---
 
