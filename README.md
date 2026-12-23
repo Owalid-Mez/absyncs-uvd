@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe">
-    <img src="https://img.shields.io/badge/Download-v1.0.5%20Setup%20(41.66%20MB)-0ea5e9?style=for-the-badge&logo=windows" alt="Download ABSyncs UVD v1.0.5" />
+    <img src="https://img.shields.io/badge/Download-v1.0.5%20Setup%20(41.68%20MB)-0ea5e9?style=for-the-badge&logo=windows" alt="Download ABSyncs UVD v1.0.5" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Linux-1e293b?style=for-the-badge" alt="Windows and Linux" />
   <img src="https://img.shields.io/badge/Languages-EN%20%7C%20FR%20%7C%20AR-6366f1?style=for-the-badge" alt="EN FR AR" />
