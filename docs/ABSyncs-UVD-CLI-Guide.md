@@ -20,7 +20,7 @@ This guide covers the cross-platform `absyncs-uvd` command line and service host
 | `sync [--config <path>] [--disk <id>]` | Probe destinations and flush due replication tasks. |
 | `disk-add --id <id> --name <name> [--drive X:] [--linux-mount <path>] [--pool\|--mirror] [--backend <path>]` | Add a virtual disk to the config. |
 | `disk-remove --id <id>` | Remove a virtual disk by ID. |
-| `cloud-auth --config <path> --disk <id> --backend <id> [--device-code] [--client-id <id>]` | Authorize a Dropbox destination. |
+| `cloud-auth --config <path> --disk <id> --backend <id> [--device-code] [--client-id <id>]` | Authorize a Google Drive or Dropbox destination. |
 | `encrypt-secrets [--config <path>]` | Encrypt plaintext config credentials using the platform credential protection. |
 | `lang <en\|fr\|ar> [--config <path>]` | Set the configured language. |
 | `license-status` | Print the current trial/license status and machine fingerprint. |
@@ -45,7 +45,7 @@ Set `ABSYNCS_UVD_CONFIG` or pass `--config <path>` to select a non-default confi
 
 The config contains top-level engine settings and a `VirtualDisks` list. Each disk has its own mount point, sync/pool mode, metadata catalog, and backend list. Start with `absyncs-uvd init`, then edit the generated JSON or manage disks with `disk-add` and `disk-remove`.
 
-Supported backend `Kind` values include `Local`, `Smb`, `Nfs`, `Sftp`, `Ftp`, `WebDav`, `S3`, and `Dropbox`. `S3` supports AWS S3 and S3-compatible providers such as Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces, IDrive e2, Hetzner Object Storage, Storj, and MinIO. For field-by-field setup steps, see the [ABSyncs UVD Destination Setup Guide](ABSyncs-UVD-Destination-Setup-Guide.md). FTP defaults to port 21 and supports a remote root path, username, and password. FTP sends credentials and content without encryption; use it only on trusted networks. SFTP encrypts the connection.
+Supported backend `Kind` values include `Local`, `Smb`, `Nfs`, `Sftp`, `Ftp`, `WebDav`, `S3`, `GoogleDrive`, and `Dropbox`. `S3` supports AWS S3 and S3-compatible providers such as Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces, IDrive e2, Hetzner Object Storage, Storj, and MinIO. For field-by-field setup steps, see the [ABSyncs UVD Destination Setup Guide](ABSyncs-UVD-Destination-Setup-Guide.md). FTP defaults to port 21 and supports a remote root path, username, and password. FTP sends credentials and content without encryption; use it only on trusted networks. SFTP encrypts the connection.
 
 Credentials can be encrypted with `encrypt-secrets`. Windows uses DPAPI. Linux uses the app's local encrypted-secret mechanism; keep the config file protected by filesystem permissions.
 

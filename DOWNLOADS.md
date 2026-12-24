@@ -4,7 +4,7 @@
 
 | File | Description | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + Kernel Driver) | `41.68 MB` | `40CFF84BAAFE1700E69070282C470372C12A6A6EB49D63FFD08955CC4D2F21A0` |
+| [**`ABSyncs-UVD-Setup-1.0.5.exe`**](https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe) | Windows 10/11 x64 Installer (GUI + `abs_cli.exe` + Kernel Driver) | `41.67 MB` | `CB473E9D20CC9663F91ACEEA5E373E91F8C6A0EADDD638E251EA7A21B93C72D8` |
 
 ### Verify Installer Integrity (PowerShell)
 
@@ -14,7 +14,7 @@ Get-FileHash .\ABSyncs-UVD-Setup-1.0.5.exe -Algorithm SHA256
 
 Expected hash:
 ```text
-40CFF84BAAFE1700E69070282C470372C12A6A6EB49D63FFD08955CC4D2F21A0
+CB473E9D20CC9663F91ACEEA5E373E91F8C6A0EADDD638E251EA7A21B93C72D8
 ```
 
 > **Windows SmartScreen Note:** If Windows shows an unrecognized-app prompt, verify that you downloaded the installer from the official GitHub Release above and that the SHA-256 hash matches. Only if the hash matches, choose **More info → Run anyway**.

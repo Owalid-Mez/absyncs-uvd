@@ -93,6 +93,15 @@ Use AWS S3 or an S3-compatible provider such as **Backblaze B2**, **Cloudflare R
 - **Path-Style:** Keep the default (`true`) unless your S3-compatible provider requires virtual-host-style addressing.
 - Start with an empty or dedicated prefix. Object storage may charge for storage, requests, and data transfer according to the provider's plan.
 
+## Google Drive
+
+- **Kind:** `GoogleDrive`
+- **Sign in with Browser:** Use the button in the destination dialog, complete Google consent, then return to ABSyncs and test the connection.
+- **OAuth Client / App ID:** Leave blank to use the built-in ABSyncs OAuth client, or enter your own Google Cloud Desktop app client ID.
+- **Client Secret:** Usually leave blank for the built-in flow, or provide the secret associated with your own OAuth client if required.
+- **Remote Path:** Optional ABSyncs folder label/path, for example `/ABSyncs`.
+- ABSyncs requests Google's non-sensitive `https://www.googleapis.com/auth/drive.file` scope, which is limited to files and folders created by ABSyncs UVD or explicitly opened/shared with it.
+
 ## Dropbox
 
 - **Kind:** `Dropbox`

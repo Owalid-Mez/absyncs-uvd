@@ -5,13 +5,13 @@
 <h1 align="center">ABSyncs Unified Virtual Drive (UVD)</h1>
 
 <p align="center">
-  <b>Unify Local SSDs, SMB NAS, NFSv3, FTP, SFTP, WebDAV, S3-Compatible Storage &amp; Dropbox into Native Virtual Drives</b><br/>
+  <b>Unify Local SSDs, SMB NAS, NFSv3, FTP, SFTP, WebDAV, S3-Compatible Storage, Google Drive &amp; Dropbox into Native Virtual Drives</b><br/>
   Windows 10/11 (GUI + CLI) &amp; Linux (FUSE3 + CLI + Web Dashboard) · <b>English</b>, <b>Français</b> &amp; <b>العربية (RTL)</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/Owalid-Mez/absyncs-uvd/releases/download/V1.0.5/ABSyncs-UVD-Setup-1.0.5.exe">
-    <img src="https://img.shields.io/badge/Download-v1.0.5%20Setup%20(41.68%20MB)-0ea5e9?style=for-the-badge&logo=windows" alt="Download ABSyncs UVD v1.0.5" />
+    <img src="https://img.shields.io/badge/Download-v1.0.5%20Setup%20(41.67%20MB)-0ea5e9?style=for-the-badge&logo=windows" alt="Download ABSyncs UVD v1.0.5" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Linux-1e293b?style=for-the-badge" alt="Windows and Linux" />
   <img src="https://img.shields.io/badge/Languages-EN%20%7C%20FR%20%7C%20AR-6366f1?style=for-the-badge" alt="EN FR AR" />
@@ -39,7 +39,7 @@
 - **SFTP (SSH)** & **FTP**
 - **WebDAV / WebDAVS** (Nextcloud, ownCloud, Synology, Hetzner)
 - **S3-Compatible Object Storage** (Amazon S3, Backblaze B2, Cloudflare R2, DigitalOcean Spaces, IDrive e2, Hetzner Object Storage, Storj, Wasabi, MinIO)
-- **Dropbox** (OAuth 2.0 PKCE browser sign-in & headless CLI `cloud-auth`)
+- **Google Drive** (`drive.file` scope) & **Dropbox** (OAuth 2.0 PKCE browser sign-in & headless CLI `cloud-auth`)
 
 ---
 
@@ -53,7 +53,7 @@
 | [**Windows User Guide**](docs/ABSyncs-User-Guide.md) | Complete Windows Tray & Dashboard manual |
 | [**Linux User Guide**](docs/ABSyncs-UVD-Linux-Guide.md) | Linux virtual drive setup, licensing, `systemd`, and Web Dashboard |
 | [**CLI Guide**](docs/ABSyncs-UVD-CLI-Guide.md) | Cross-platform `absyncs-uvd` / `abs_cli.exe` command reference |
-| [**Destination Setup Guide**](docs/ABSyncs-UVD-Destination-Setup-Guide.md) | Field-by-field setup for Local, SMB, NFS, FTP, SFTP, WebDAV, S3 & Dropbox |
+| [**Destination Setup Guide**](docs/ABSyncs-UVD-Destination-Setup-Guide.md) | Field-by-field setup for Local, SMB, NFS, FTP, SFTP, WebDAV, S3, Google Drive & Dropbox |
 | [**End-User License Agreement**](EULA.md) | License terms, trial rules, and legal notices |
 
 ---

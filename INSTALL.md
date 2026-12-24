@@ -6,7 +6,7 @@
 2. Run the installer as **Administrator**.
    - Installs **ABSyncs UVD** (`absyncsuvd_ui.exe`), the Windows CLI (`abs_cli.exe`), and the **ABSyncs Virtual Drive Kernel Driver**.
 3. Launch **ABSyncs UVD** from the Desktop or Start Menu.
-4. Click **`+ Add Destination`** to connect your first storage target (Local, SMB, NFS, FTP, SFTP, WebDAV, S3, or Dropbox).
+4. Click **`+ Add Destination`** to connect your first storage target (Local, SMB, NFS, FTP, SFTP, WebDAV, S3, Google Drive, or Dropbox).
 
 > **Note on UAC / Elevation:** Run **ABSyncs UVD** as a normal user (not elevated as Administrator) so mounted virtual drives appear in standard Windows Explorer.
 

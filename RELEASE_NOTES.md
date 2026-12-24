@@ -7,8 +7,8 @@
   - Manage virtual disks, mount/unmount, sync/probe, storage destinations, and offline `.absreq`/`.abslic` licensing from any browser on Linux (including headless servers via SSH port-forwarding) and Windows.
 - **Expanded S3-Compatible Storage Support & Documentation:**
   - Updated destination setup documentation and website with endpoint guidance for **Amazon S3**, **Backblaze B2**, **Cloudflare R2**, **DigitalOcean Spaces**, **IDrive e2**, **Hetzner Object Storage**, **Storj**, **Wasabi**, and **MinIO**.
-- **Google Drive Backend Removed/Disabled:**
-  - Disabled and hidden Google Drive integration across the UI, CLI, storage factory, documentation, and website.
+- **Google Drive Integration (`drive.file` Scope):**
+  - Re-enabled Google Drive using the non-sensitive `drive.file` scope (accesses only files and folders created by or explicitly opened with ABSyncs UVD), aligned with Google Brand Verification requirements.
 - **Binary Protection:**
   - Added Obfuscar symbol renaming, string hiding, method optimization, and `SuppressIldasm` to Windows release assemblies in the installer pipeline.
 - **Documentation Updates:**
